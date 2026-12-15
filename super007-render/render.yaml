@@ -3,7 +3,7 @@ services:
     name: super007
     runtime: node
     plan: starter
-    rootDir: super007
+    rootDir: super007-render/super007
     buildCommand: npm ci
     startCommand: npm start
     disk:
