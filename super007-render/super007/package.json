@@ -1,0 +1,21 @@
+{
+  "name": "super007-bar-ordering",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "setup": "node server/setup.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.2.0",
+    "express": "5.3.0",
+    "helmet": "9.0.0",
+    "multer": "2.5.0",
+    "qrcode": "1.5.4",
+    "sharp": "0.35.6"
+  }
+}

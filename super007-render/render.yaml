@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: super007
+    runtime: node
+    plan: starter
+    rootDir: super007
+    buildCommand: npm ci
+    startCommand: npm start
+    disk:
+      name: super007-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DATABASE_PATH
+        value: /var/data/super007.sqlite
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "1"
+      - key: SESSION_SECRET
+        generateValue: true
